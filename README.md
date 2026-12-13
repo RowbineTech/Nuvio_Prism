@@ -7,7 +7,7 @@
 [![Latest Release](https://img.shields.io/github/v/release/RowbineTech/Nuvio_Prism?style=for-the-badge&color=8A63D2&label=Release)](https://github.com/RowbineTech/Nuvio_Prism/releases/latest)
 [![Platform](https://img.shields.io/badge/Platform-Android%20TV%20%7C%20Google%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/RowbineTech/Nuvio_Prism/releases/latest)
 [![License](https://img.shields.io/badge/License-GPLv3-blue.svg?style=for-the-badge)](LICENSE)
-[![Companion](https://img.shields.io/badge/Launcher-Prism%20Home-5B8DEF?style=for-the-badge)](https://github.com/RowbineTech/prism-home)
+[![Companion](https://img.shields.io/badge/Launcher-Prism%20Home-5B8DEF?style=for-the-badge)](https://github.com/RowbineTech/Prism_Home)
 
 [Download](#download--which-apk-should-i-pick) · [What's Included](#whats-included-over-upstream) · [Companion Launcher](#companion-launcher-prism-home) · [Credits & License](#credits--license)
 
@@ -46,7 +46,7 @@ Grab the matching APK from the [**latest GitHub Release**](https://github.com/Ro
 
 ## Companion Launcher: Prism Home
 
-Nuvio Prism pairs with [**Prism Home**](https://github.com/RowbineTech/prism-home) — a Liquid Glass Android TV launcher featuring:
+Nuvio Prism pairs with [**Prism Home**](https://github.com/RowbineTech/Prism_Home) — a Liquid Glass Android TV launcher featuring:
 - Full-bleed TMDB Hero & smoked Apple TV-style dock
 - Unified **My List**, **Continue Watching**, and **Collections** synced with Nuvio Prism
 - Cold-boot Profile Picker, strict **Kids Mode**, **Studio/Network logo pills**, and **Quick Switch**
