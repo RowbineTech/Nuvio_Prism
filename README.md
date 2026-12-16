@@ -17,44 +17,43 @@
 
 ## Download & Which APK Should I Pick?
 
-Grab the matching APK from the [**latest GitHub Release**](https://github.com/RowbineTech/Nuvio_Prism/releases/latest) and sideload it onto your Android TV or Google TV device:
+The latest public build is **`1.2.0-arc.6.1+prism.6`**. Download the matching APK from the [latest GitHub Release](https://github.com/RowbineTech/Nuvio_Prism/releases/latest):
 
 | APK Asset | Architecture | Recommended Devices |
 | :--- | :--- | :--- |
-| **`app-full-arm64-v8a-release.apk`** | 64-bit ARM (`arm64-v8a`) | NVIDIA Shield TV Pro, modern Android TV / Google TV boxes |
-| **`app-full-armeabi-v7a-release.apk`** | 32-bit ARM (`armeabi-v7a`) | Many TCL / Sony / Humax TVs, Chromecast with Google TV, Fire TV Stick |
-| **`app-full-universal-release.apk`** | Universal (all ABIs) | Use if you're unsure which architecture your TV runs |
+| **`app-full-arm64-v8a-release.apk`** | 64-bit ARM (`arm64-v8a`) | NVIDIA Shield TV Pro and modern Android TV / Google TV boxes |
+| **`app-full-armeabi-v7a-release.apk`** | 32-bit ARM (`armeabi-v7a`) | Many TCL / Sony / Humax TVs and older ARM devices |
+| **`app-full-universal-release.apk`** | Universal | Use if you're unsure which architecture your TV uses |
 
 > [!TIP]
-> **Built-in updates:** Once installed, Nuvio Prism automatically checks `RowbineTech/Nuvio_Prism` for new releases so you can update directly from inside the app.
+> Once installed, Nuvio Prism checks `RowbineTech/Nuvio_Prism` for updates.
 
 ---
 
 ## What's Included Over Upstream
 
-- **Prism Home Beacon Bridge (`content://com.nuvio.tv.prism.launcher/profiles`):**
-  - Exposes profiles, avatars, seasonal avatar hats, and active profile switching to **Prism Home**.
-  - Syncs **Continue Watching** state and custom **Collection folders** directly to the launcher.
-  - **2-Way Watchlist (`My List`) Sync (`prism.5+`):** Bookmarking or removing a movie/show in either **Prism Home** or **Nuvio Prism** stays in sync per profile.
-- **Device-Local TV Overscan Safe Zone (`Off / 3% / 5%`):**
-  - Located under **Settings → Layout → Sidebar → TV Overscan Safe Zone**.
-  - Insets menus away from cropped TV edges on older 1080p displays while keeping full-screen video playback 100% edge-to-edge.
-  - Stored device-locally so enabling overscan padding on one TV never shrinks the UI on another TV in your cloud profile.
-- **Instant Launch:** Startup splash screen is disabled by default for faster transitions from **Prism Home**.
+- **Prism Home Beacon Bridge (`content://com.nuvio.tv.prism.launcher/profiles`):** Exposes profiles, avatars, active profile switching, Continue Watching, Scout recommendations, and collection folders to Prism Home.
+- **Two-Way Watchlist Sync (`prism.5+`):** Bookmarking or removing a title in either Prism Home or Nuvio Prism stays synchronized per profile.
+- **Scout Refresh Sync (`prism.6+`):** Supports forced rebuild IPC, five-minute rebuild throttling, taste-history rebuilds, and launcher push notifications.
+- **Device-Local TV Overscan Safe Zone (`Off / 3% / 5%`):** Configured under **Settings → Layout → Sidebar → TV Overscan Safe Zone** and kept separate from cloud profile settings.
+- **Instant Launch:** Startup splash screen is disabled by default for faster launches from Prism Home.
+- **Upstream Base:** Based on Nuvio Arc `1.2.0-arc.6.1`.
 
 ---
 
 ## Companion Launcher: Prism Home
 
-Nuvio Prism pairs with [**Prism Home**](https://github.com/RowbineTech/Prism_Home) — a Liquid Glass Android TV launcher featuring:
-- Full-bleed TMDB Hero & smoked Apple TV-style dock
-- Unified **My List**, **Continue Watching**, and **Collections** synced with Nuvio Prism
-- Cold-boot Profile Picker, strict **Kids Mode**, **Studio/Network logo pills**, and **Quick Switch**
+Nuvio Prism pairs with [Prism Home](https://github.com/RowbineTech/Prism_Home), including:
+- Full-bleed TMDB Hero and Scout recommendations
+- Unified `My List`, Continue Watching, and Collections
+- Cold-boot profile picker and strict Kids Mode
+- Studio/Network logo pills and Quick Switch
 
 ---
 
 ## Credits & License
 
 - **Package ID:** `com.nuvio.tv.prism`
+- **Source/build pipeline:** [RowbineTech/NuvioPrism-source](https://github.com/RowbineTech/NuvioPrism-source)
 - **Upstream:** Built on [Nuvio Arc](https://github.com/ysosrs123/NuvioTV-Fork) and [NuvioTVbeacon](https://github.com/antgash/NuvioTVbeacon).
 - **License:** [GNU GPL v3](LICENSE)
